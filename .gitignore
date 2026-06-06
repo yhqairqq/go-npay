@@ -1,0 +1,38 @@
+# 编译产物
+/bin/
+/rpc
+*.exe
+*.dll
+*.so
+*.dylib
+__debug_bin*
+
+# 依赖 vendor（克隆后执行 go mod vendor 或 go mod download）
+/vendor/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境与密钥
+.env
+.env.*
+*.local
+go.env
+
+# 备份与临时
+projectFilesBackup/
+/tmp/
+*.log
+coverage.out
+*.test
+
+# Cursor
+.cursor/
